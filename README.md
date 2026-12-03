@@ -114,6 +114,81 @@
 - [Подготовка презентации] (https://vkvideo.ru/video-236722082_456239066)
 - [Защита лабораторной работы] (https://vkvideo.ru/video-236722082_456239067)
 
+- Репозиторий
+- [Рабочий репозиторий] (https://github.com/hussen2022hamza/Laboratory-task)
+- [Релиз v9.0.0] (https://github.com/hussen2022hamza/Laboratory-task/releases/tag/v4.0.0)
+
+- # Лаб 5 -  
+## Скринкасты
+- [Rutube] (https://rutube.ru/channel/74896642/)
+- [Выполнение лабораторной работы] (https://rutube.ru/video/private/d1db0fda3d094520334438e29282a3fd/?p=AfzXMuVpPi0-pQZZcHk5Hw)
+- [Подготовка отчёта] (https://rutube.ru/video/private/f95086bdadf5801ca1aae6b33de0db2c/?p=QvxYOR8jrba6CXCGTvb26A)
+- [Подготовка презентации] (https://rutube.ru/video/private/c69551e1940b177cf79e16e8e1696751/?p=KLtTxxlETDVohpo1EfjBEw)
+- [Защита лабораторной работы] (https://rutube.ru/video/private/33e8c04de025d3534564cdbae4dd5c7e/?p=OT5ltlfk-R3UiuRR_TE5Jg)
+
+
+
+
+- [VKvideo] (https://vkvideo.ru/@club236722082/playlists)
+- [Выполнение лабораторной работы] (https://vkvideo.ru/video-236722082_456239073)
+- [Подготовка отчёта] (https://vkvideo.ru/video-236722082_456239074)
+- [Подготовка презентации] (https://vkvideo.ru/video-236722082_456239072)
+- [Защита лабораторной работы] (https://vkvideo.ru/video-236722082_456239075)
+
+- Репозиторий
+- [Рабочий репозиторий] (https://github.com/hussen2022hamza/Laboratory-task)
+- [Релиз v9.0.0] (https://github.com/hussen2022hamza/Laboratory-task/releases/tag/v5.0.0)
+
+
+
+- # Лаб 6 -  
+## Скринкасты
+- [Rutube] (https://rutube.ru/channel/74896642/)
+- [Выполнение лабораторной работы] (https://rutube.ru/video/private/0895a203f302661d76267fca5f621041/?p=sV8J4q1JFSAPq4wLfFVqNg)
+- [Подготовка отчёта] (https://rutube.ru/video/private/7f96303bfbe1153c076da13be98f4f08/?p=LMyMBfongyRqKjRvbXgjYg)
+- [Подготовка презентации] (https://rutube.ru/video/private/4a043737f6fe2283f15c6b108fb28cf8/?p=QO7yVFYOlEO-B08KjsZfkA)
+- [Защита лабораторной работы] (https://rutube.ru/video/private/ced96a8796db3fbaaeb4086b34f8bc14/?p=Ie0PuQjr4SLgs9aA7wjmKQ)
+
+
+
+
+- [VKvideo] (https://vkvideo.ru/@club236722082/playlists)
+- [Выполнение лабораторной работы] (https://vkvideo.ru/video-236722082_456239079)
+- [Подготовка отчёта] (https://vkvideo.ru/video-236722082_456239077)
+- [Подготовка презентации] (https://vkvideo.ru/video-236722082_456239076)
+- [Защита лабораторной работы] (https://vkvideo.ru/video-236722082_456239078)
+
+
+
+
+Репозиторий
+- [Рабочий репозиторий] (https://github.com/hussen2022hamza/Laboratory-task)
+- [Релиз v6.0.0] (https://github.com/hussen2022hamza/Laboratory-task/releases/tag/v6.0.0)
+
+- # Лаб 7 -  
+## Скринкасты
+- [Rutube] (https://rutube.ru/channel/74896642/)
+- [Выполнение лабораторной работы] (https://rutube.ru/video/private/7b29f9f12bd631a9774ddd043a3151c7/?p=GQYJJMsyspZj5w5L-NdGsg)
+- [Подготовка отчёта] (https://rutube.ru/video/private/207e62ebf8d8ab3750ac2b42737117cc/?p=_VZ_GUPp4DMIHGzIHQvZOQ)
+- [Подготовка презентации] (https://rutube.ru/video/private/56f319446f61d10bb604ff29d3651219/?p=UV9ywNA9iMBRlQB8fKkXog)
+- [Защита лабораторной работы] (https://rutube.ru/video/private/4adddb3f9b898eb8d425043f18150010/?p=bwpqp1bdcGKTEDnlvjyPdw)
+
+
+
+
+- [VKvideo] (https://vkvideo.ru/@club236722082/playlists)
+- [Выполнение лабораторной работы] (https://vkvideo.ru/video-236722082_456239081)
+- [Подготовка отчёта] (https://vkvideo.ru/video-236722082_456239082)
+- [Подготовка презентации] (https://vkvideo.ru/video-236722082_456239083)
+- [Защита лабораторной работы] (https://vkvideo.ru/video-236722082_456239080)
+
+
+
+
+Репозиторий
+- [Рабочий репозиторий] (https://github.com/hussen2022hamza/Laboratory-task)
+- [Релиз v7.0.0] (https://github.com/hussen2022hamza/Laboratory-task/releases/tag/v7.0.0)
+
 
 
 
